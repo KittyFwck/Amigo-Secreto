@@ -1,0 +1,55 @@
+# Amigo Secreto 🎁
+
+Este projeto é um simples sorteador de **Amigo Secreto** feito com **HTML**, **CSS** e **JavaScript**.
+
+O foco deste desafio é **praticar lógica de programação** usando:
+- Funções
+- Arrays
+- Condicionais
+- Variáveis
+
+---
+
+## 📂 Estrutura do Projeto
+/
+├── index.html # Estrutura da página
+├── style.css # Estilos visuais
+├── app.js # Lógica em JavaScript
+├── assets/ # Imagens usadas no projeto
+└── README.md # Documentação
+
+yaml
+Copiar
+Editar
+
+---
+
+## 🚀 Como Funciona
+1. Digite o nome de um amigo no campo de texto.
+2. Clique em **Adicionar** para inserir o nome na lista.
+3. Quando houver pelo menos dois nomes, clique em **Sortear amigo**.
+4. O sistema escolherá um nome aleatório e mostrará o resultado na tela.
+
+---
+
+## 🛠 Tecnologias Usadas
+- **HTML5** → Estrutura do conteúdo
+- **CSS3** → Estilização da interface
+- **JavaScript** → Lógica do sorteio
+
+---
+
+## 💡 Regras de Validação
+- Não é possível adicionar nomes vazios.
+- Não é possível adicionar nomes repetidos.
+- É necessário ter pelo menos **2 amigos** para sortear.
+
+---
+
+## 📷 Imagem de Exemplo
+![Preview](assets/amigo-secreto.png)
+
+---
+
+## 📜 Licença
+Este projeto é de uso livre para estudos e práticas de lógica de programação.
