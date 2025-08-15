@@ -18,10 +18,6 @@ O foco deste desafio é **praticar lógica de programação** usando:
 ├── assets/ # Imagens usadas no projeto
 └── README.md # Documentação
 
-yaml
-Copiar
-Editar
-
 ---
 
 ## 🚀 Como Funciona
@@ -43,12 +39,6 @@ Editar
 - Não é possível adicionar nomes vazios.
 - Não é possível adicionar nomes repetidos.
 - É necessário ter pelo menos **2 amigos** para sortear.
-
----
-
-## 📷 Imagem de Exemplo
-![Preview](assets/amigo-secreto.png)
-
 ---
 
 ## 📜 Licença
